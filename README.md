@@ -51,4 +51,13 @@ npm run preview
 ```
 
 The `npm run build` command outputs pure static files (`HTML`, `CSS`, `JS`, and assets) in the `dist/` directory, ready to deploy to Netlify, Vercel, GitHub Pages, Cloudflare Pages, AWS S3, or any static web server.
+
+## Deploy to Netlify
+
+Connect the GitHub repository to Netlify and use the build settings in `netlify.toml`:
+
+- Build command: `npm run build`
+- Publish directory: `dist`
+
+Netlify installs dependencies from `package-lock.json`; `node_modules/` and the generated `dist/` output are excluded from Git.
 # powerkingiel

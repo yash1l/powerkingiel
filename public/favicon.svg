@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#090D16" />
+  <path
+    d="M12 44L8 20L22 30L32 12L42 30L56 20L52 44H12Z"
+    stroke="url(#crownGrad)"
+    stroke-width="3.5"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M34 22L25 35H32L30 48L40 33H33L34 22Z"
+    fill="#FBBF24"
+  />
+  <defs>
+    <linearGradient id="crownGrad" x1="8" y1="12" x2="56" y2="44" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00D2FF" />
+      <stop offset="1" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+</svg>
